@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-hume",
-  "version": "1.2.2",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.3.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/hume 3.0.83 to 3.0.85. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/hume 3.0.88.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-hume",
   "upstream": [
     {
       "name": "@ai-sdk/hume",
-      "reviewedVersion": "3.0.85",
+      "reviewedVersion": "3.0.88",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.hume`, `HumeSpeechModel`, `HumeProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.hume`, `HumeSpeechModel`, `HumeProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-vK00YIxJFsEkO/lmTgNZHo523xeJBxo/uYYv2HuWgFnXuuvd9hGWSuWqbBPS20r8pGXOmTYi58XzIBTj/9rfSQ==",
-      "sourceRef": "npm:@ai-sdk/hume@3.0.85",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-ygWLtSzFvAGZd5C4q+FAERy2IdNXu3ISgxw7J5bSzTBovAo9t6kqLJ9rcTAqhefllTqrnRc80LQ9pOdYs3mACw==",
+      "sourceRef": "npm:@ai-sdk/hume@3.0.88",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -57,7 +57,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-hume/Porting/map.json",
-      "sha256": "a37f72056a5da2194d41bc151b1cf588470120dc4566ec9297ab0827aae798d9"
+      "sha256": "37a7ad1f98c96772998e29cac451379b89564c66dd50d6f49cd897e4f4be4dab"
     },
     {
       "canonicalPath": "Packages/swift-ai-hume/README.md",
@@ -69,7 +69,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-hume/Sources/SwiftAIHume/HumeProvider.swift",
-      "sha256": "1f003e7ccfe4122e79752baaa907e74482584396dbd54b13bbf93e0974b1070d"
+      "sha256": "e7942b9620a861ac5af02bca63cf51e3d85df80630f6c6973ee39a0da8d04ab7"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-hume/Sources/SwiftAIHume/PublishedModelCapabilities.swift",
+      "sha256": "d4ce5924b4280e9d2c6fc344c55e96471abe74113b08516d4c23f3686c8de3b0"
     },
     {
       "canonicalPath": "Packages/swift-ai-hume/Tests/SwiftAIHumeTests/FixtureDownloadTransport.swift",
@@ -77,11 +81,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-hume/Tests/SwiftAIHumeTests/HumeProviderTests.swift",
-      "sha256": "6e822c89a9719f62e2b10c8e7c5f738c81adc15122cb3f1a89e58699c4e05fb2"
+      "sha256": "2a6f0e32495ec9cbc7dfcee03a8fa44cefbab5526d2ea138e75ff95c890647a0"
     },
     {
       "canonicalPath": "Packages/swift-ai-hume/Tests/SwiftAIHumeTests/HumeUpstreamParityTests.swift",
-      "sha256": "0fdf36dda13680225554383d64fb2b0692d7eebe6606192e2dc9c26c273dc190"
+      "sha256": "bbd8fb83d5709a0aaa298d96928ea44a1cd621871a06ad5c24d1d0474403d268"
     },
     {
       "canonicalPath": "Packages/swift-ai-hume/Tests/SwiftAIHumeTests/TestSupport.swift",

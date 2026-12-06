@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/hume",
-      "reviewedVersion": "3.0.85",
+      "reviewedVersion": "3.0.88",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.hume`, `HumeSpeechModel`, `HumeProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.hume`, `HumeSpeechModel`, `HumeProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-vK00YIxJFsEkO/lmTgNZHo523xeJBxo/uYYv2HuWgFnXuuvd9hGWSuWqbBPS20r8pGXOmTYi58XzIBTj/9rfSQ==",
-      "sourceRef": "npm:@ai-sdk/hume@3.0.85",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-ygWLtSzFvAGZd5C4q+FAERy2IdNXu3ISgxw7J5bSzTBovAo9t6kqLJ9rcTAqhefllTqrnRc80LQ9pOdYs3mACw==",
+      "sourceRef": "npm:@ai-sdk/hume@3.0.88",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }

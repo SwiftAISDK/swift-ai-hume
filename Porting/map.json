@@ -18,7 +18,8 @@
   "swift": {
     "sources": [
       "Sources/SwiftAIHume/HumeAudioModels.swift",
-      "Sources/SwiftAIHume/HumeProvider.swift"
+      "Sources/SwiftAIHume/HumeProvider.swift",
+      "Sources/SwiftAIHume/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIHumeTests/FixtureDownloadTransport.swift",
