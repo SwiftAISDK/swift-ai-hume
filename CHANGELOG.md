@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.1
+## 1.3.2
 
-- Refresh the @ai-sdk/hume request identity to 3.0.92.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Refresh @ai-sdk/hume request identification.
+  Compatibility: Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0.

@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/hume",
-      "reviewedVersion": "3.0.92",
+      "reviewedVersion": "3.0.99",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.hume`, `HumeSpeechModel`, `HumeProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-hume/Porting/map.json and the package test suite. Matching-release comparison for 3.0.92 to 3.0.99.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-JtS4faXYh2P8M0ppNGLjqMAc3wUnLkVNPSn20u2e0/ginKvDoDCbSKoDNsy1D6GOS2MvRwBCg5a9tqiwrhQmSA==",
-      "sourceRef": "npm:@ai-sdk/hume@3.0.92",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-nU1TE7aHtSnGwxwWVEJu84d0RbCAQD42SMdobHodNhu2sCruKXJinEdInm4joeGBhlYbl0iZeyXPEy48FX/yLQ==",
+      "sourceRef": "npm:@ai-sdk/hume@3.0.99",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/hume request identity to 3.0.92."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ]
 }
